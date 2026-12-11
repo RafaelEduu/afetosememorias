@@ -1,0 +1,25 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+    "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  
+  "servers": {
+    "console-ninja": {
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "node",
+        "%USERPROFILE%/.console-ninja/mcp/"
+      ]
+    }
+  
+}
+}
